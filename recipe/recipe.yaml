@@ -5,7 +5,7 @@ schema_version: 1
 # cppbmad: YYYYMMDD-M[.N]  (bindings bugfix patch N)
 
 context:
-  version: "20261217-0"
+  version: "20261217-0.1"
   safe_version: ${{ version | replace("-", ".") }}
   bmad_version: ${{ version | split(".") | first | replace("-", ".") }}
   build: 0
@@ -16,7 +16,7 @@ recipe:
 
 source:
   - url: https://github.com/ken-lauer/cppbmad/archive/${{ version }}.tar.gz
-    sha256: 1573de8ef9f712edbe5c187c60aa57ad25a9d2b811a72ad6f78765c61c8e296e
+    sha256: f57f7ac9308106ae215362553e9243a900e121fdb41a314ff7d50f2cadd4c3fa
 
 build:
   number: ${{ build }}
